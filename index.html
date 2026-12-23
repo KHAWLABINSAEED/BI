@@ -1284,7 +1284,7 @@ body.light #skills .skill-checks span::before{background:rgba(11,111,166,.14)!im
       document.querySelectorAll('.name-en').forEach(el => el.hidden = lang === 'ar');
       document.querySelectorAll('.name-ar').forEach(el => el.hidden = lang !== 'ar');
     };
-    let currentLang = 'ar';
+    let currentLang = 'en';
     translations(currentLang);
     root.classList.remove('js-loading');
     langButton.addEventListener('click', () => { currentLang = currentLang === 'en' ? 'ar' : 'en'; translations(currentLang); });
